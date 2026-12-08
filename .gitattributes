@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.apk binary
+# Lo que bajan las apps va tal cual: la app comprueba su huella (sha256)
+descargas/* -text
